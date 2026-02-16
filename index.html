@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>CallFilter | Silence the Noise</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    <link href="css/styles.css" rel="stylesheet" />
+</head>
+<body class="bg-background-dark text-slate-100 selection:bg-primary/30">
+
+<!-- Navbar -->
+<nav class="sticky top-0 z-50 w-full border-b border-border-subtle bg-background-dark/80 backdrop-blur-md">
+    <div class="max-w-[1200px] mx-auto px-6 h-16 flex items-center justify-between">
+        <a href="index.html" class="flex items-center gap-2.5">
+            <div class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center text-white">
+                <span class="material-symbols-outlined !text-xl">shield_with_heart</span>
+            </div>
+            <span class="text-xl font-bold tracking-tight">CallFilter</span>
+        </a>
+        <div class="hidden md:flex items-center gap-10">
+            <a class="text-sm font-medium hover:text-primary transition-colors" href="index.html">Home</a>
+            <a class="text-sm font-medium hover:text-primary transition-colors" href="https://github.com/PedroRau">GitHub</a>
+            <a class="text-sm font-medium hover:text-primary transition-colors" href="privacy.html">Privacy Policy</a>
+        </div>
+        <div class="hidden md:block">
+            <button class="bg-primary hover:bg-primary/90 text-white px-5 py-2 rounded-lg text-sm font-semibold transition-all">
+                Download
+            </button>
+        </div>
+        <!-- Hamburger (mobile) -->
+        <button id="hamburger-btn" class="md:hidden text-slate-300" aria-label="Toggle menu">
+            <span class="material-symbols-outlined text-[28px]">menu</span>
+        </button>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="md:hidden border-t border-border-subtle bg-background-dark">
+        <div class="px-6 py-4 space-y-4">
+            <a class="block text-sm font-medium hover:text-primary transition-colors" href="index.html">Home</a>
+            <a class="block text-sm font-medium hover:text-primary transition-colors" href="https://github.com/PedroRau">GitHub</a>
+            <a class="block text-sm font-medium hover:text-primary transition-colors" href="privacy.html">Privacy Policy</a>
+            <button class="w-full bg-primary hover:bg-primary/90 text-white px-5 py-2 rounded-lg text-sm font-semibold transition-all">
+                Download
+            </button>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="relative hero-gradient pt-16 pb-20 md:pt-24 md:pb-32 overflow-hidden">
+    <div class="max-w-[1200px] mx-auto px-6 flex flex-col xl:flex-row items-center gap-12 xl:gap-16">
+        <div class="flex-1 space-y-6 md:space-y-8 text-center xl:text-left">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold tracking-wide uppercase">
+                <span class="w-1 h-1 rounded-full bg-primary"></span>
+                Version 1.0 Now Available
+            </div>
+            <h1 class="text-4xl md:text-6xl xl:text-7xl font-extrabold tracking-tight leading-[1.1]">
+                CallFilter: <span class="text-primary">Silence</span> the Noise.
+            </h1>
+            <p class="text-lg md:text-xl text-slate-400 max-w-xl mx-auto xl:mx-0 leading-relaxed">
+                A privacy-first, developer-centric call blocker for Android. Local processing, zero tracking, and powerful custom regex rules.
+            </p>
+            <div class="flex flex-col sm:flex-row flex-wrap gap-4 justify-center xl:justify-start">
+                <button class="bg-primary hover:bg-primary/90 text-white h-12 px-8 rounded-lg font-bold flex items-center justify-center gap-2 transition-all">
+                    <span class="material-symbols-outlined !text-[20px]">code</span>
+                    View on GitHub
+                </button>
+                <button class="bg-surface border border-border-subtle hover:bg-white/5 text-slate-300 h-12 px-8 rounded-lg font-bold flex items-center justify-center gap-2 transition-all">
+                    <span class="material-symbols-outlined !text-[20px]">download</span>
+                    Download on Play Store
+                </button>
+            </div>
+        </div>
+        <div class="flex-1 flex justify-center xl:justify-end">
+            <div class="relative w-60 h-[480px] md:w-72 md:h-[580px] bg-slate-800 rounded-[3rem] border-[8px] border-slate-900 shadow-2xl overflow-hidden">
+                <div class="absolute top-0 w-full h-6 bg-slate-900 flex justify-center">
+                    <div class="w-20 h-4 bg-black rounded-b-xl"></div>
+                </div>
+                <div class="w-full h-full bg-center bg-cover" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBtwVQT_kH5DJWIgIAJIMtxc2_d5RPP3VaaVvt-srJr9GZQS8G1Wcs6pPL8fYNmixWPt9T8O_AhJDe7teDp3Xzcncyxr2wFIjtbpTypdxZs8OfBl-Fo2tAFnOTMtI-I1X-scd-ZRSlBklwsZo62-A1Mtvr4IiyCMWeYAmrJUkyLit-thk9ZzkEhmbvXRJc4eHPTiN0zyj12cYxcErZ4FjHRDzmoJL6swcboP4vzKXsBEXiw5abbCa9zy1zcwCa8fHXvaF_Ownm2_wM')"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Bar -->
+<section class="border-y border-border-subtle bg-surface/30">
+    <div class="max-w-[1200px] mx-auto px-6 py-12">
+        <div class="grid grid-cols-2 md:grid-cols-5 gap-8">
+            <div class="flex flex-col items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-3xl">block</span>
+                <span class="text-sm font-semibold tracking-tight uppercase opacity-60">Blocks Spam</span>
+            </div>
+            <div class="flex flex-col items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-3xl">cloud_off</span>
+                <span class="text-sm font-semibold tracking-tight uppercase opacity-60">100% Offline</span>
+            </div>
+            <div class="flex flex-col items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-3xl">terminal</span>
+                <span class="text-sm font-semibold tracking-tight uppercase opacity-60">Regex Rules</span>
+            </div>
+            <div class="flex flex-col items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-3xl">no_accounts</span>
+                <span class="text-sm font-semibold tracking-tight uppercase opacity-60">Zero Accounts</span>
+            </div>
+            <div class="flex flex-col items-center gap-3 col-span-2 md:col-span-1">
+                <span class="material-symbols-outlined text-primary text-3xl">visibility_off</span>
+                <span class="text-sm font-semibold tracking-tight uppercase opacity-60">No Tracking</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Interface Preview -->
+<section class="py-20 md:py-32">
+    <div class="max-w-[1200px] mx-auto px-6">
+        <div class="text-center mb-12 md:mb-20 space-y-4">
+            <h2 class="text-3xl md:text-4xl font-bold tracking-tight">Pure Minimalist Interface</h2>
+            <p class="text-slate-400">Designed by developers, for clarity and efficiency.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
+            <div class="space-y-6">
+                <div class="aspect-[9/16] bg-surface border border-border-subtle rounded-2xl p-4 flex items-center justify-center">
+                    <div class="w-full h-full rounded-lg bg-center bg-cover" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAwO-fX-XBm-xxAJgMTIxLZoGvUbwExqF4hzwbGfzX-vu13-Usl1DOwESz_mm18E6dYJjI2_wrAj4WT_EpjsymocYrBGs13ptTLGEWDCNiE-lB1jLLtGppGJjfvm08KwuqVt3GB_V4uNcrM1nd0pPIJEVaOyuEsWrYa9fGGxHMa6eQP9sWEBaSaDeOg6643LUVYoPLHzfVvJ1chWfhE8qu-my4WRpy5FocPCyA-JI3p7PTO9-OV5USmXuMaK5u3dfO8j8nzGWIFWl8')"></div>
+                </div>
+                <p class="text-center font-medium opacity-70">Main Dashboard</p>
+            </div>
+            <div class="space-y-6">
+                <div class="aspect-[9/16] bg-surface border border-border-subtle rounded-2xl p-4 flex items-center justify-center">
+                    <div class="w-full h-full rounded-lg bg-center bg-cover" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCMwL_1uB-3v-vWDzncYj__R4un0xKpGI1Ie9GSAeh5lHIbt5pQTXg85YLsck62ZCPZs83kIp0QWzagcz4WQ2clC2o4mDLgiMWTInfomvAbK4RBkGC-VCWdL9gCC5npI5xoZGaXF4tjsxY62hQuomTz6qS4Kkfxgk8PcV4W4YDJou51KDTpfrZzWm9QIE43kel0-paJsIqR-XMaO_HWmTclNhFic0jV1clV7WuU7hbhJ8eREGb-TAsWnZ02kguf9VJw0FLvKcoSRa4')"></div>
+                </div>
+                <p class="text-center font-medium opacity-70">Advanced Rule Editor</p>
+            </div>
+            <div class="space-y-6">
+                <div class="aspect-[9/16] bg-surface border border-border-subtle rounded-2xl p-4 flex items-center justify-center">
+                    <div class="w-full h-full rounded-lg bg-center bg-cover" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB81hRHjVbUtO1bqWxxxvCtJKPiU2TLjX61FCNUPvEqJOB1S6pcpGr3z2vQacK-2xxlr95QM4W2O88YDWHOWGGLkkvLywCgLc83-Fm5HshJWDuSMxxTqpfLUakmpbrSuZHMOXFOwvwE3fEwNaqBCTwelPq9NwjZYh3QWPVHLGgD9bDt2sd6RE3X1700nzD8KDbEaRWTbaJr8DAq-D1chyFUnbQZJ_l2HuYHqiE2Rak0SAgDjDofJqIHfRzaEzJZ210g2-HipWWVFiI')"></div>
+                </div>
+                <p class="text-center font-medium opacity-70">Filtered Logs</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- On-Device Intelligence -->
+<section class="py-20 md:py-32 bg-surface">
+    <div class="max-w-[1200px] mx-auto px-6">
+        <div class="bg-background-dark border border-border-subtle rounded-xl p-8 md:p-16 flex flex-col xl:flex-row gap-12 xl:gap-16 items-center">
+            <div class="flex-1 space-y-6">
+                <div class="w-12 h-12 bg-primary/20 rounded-lg flex items-center justify-center text-primary">
+                    <span class="material-symbols-outlined">memory</span>
+                </div>
+                <h3 class="text-2xl md:text-3xl font-bold tracking-tight">On-Device Intelligence</h3>
+                <p class="text-slate-400 leading-relaxed text-base md:text-lg">
+                    CallFilter utilizes Android's native <code class="bg-primary/10 text-primary px-2 py-0.5 rounded font-mono text-sm">CallScreeningService</code> API. Unlike traditional apps, we don't upload your contact list or logs to the cloud. Every single check happens locally in milliseconds, ensuring your telephony data remains yours.
+                </p>
+                <ul class="space-y-4">
+                    <li class="flex items-center gap-3 text-slate-300">
+                        <span class="material-symbols-outlined text-primary !text-xl">check_circle</span>
+                        No remote database lookups
+                    </li>
+                    <li class="flex items-center gap-3 text-slate-300">
+                        <span class="material-symbols-outlined text-primary !text-xl">check_circle</span>
+                        SQLite-based local rule engine
+                    </li>
+                    <li class="flex items-center gap-3 text-slate-300">
+                        <span class="material-symbols-outlined text-primary !text-xl">check_circle</span>
+                        Zero-latency call processing
+                    </li>
+                </ul>
+            </div>
+            <div class="flex-1 w-full max-w-md">
+                <div class="p-6 bg-background-dark border border-border-subtle rounded-lg font-mono text-sm text-slate-500 overflow-hidden shadow-2xl">
+                    <div class="flex gap-1.5 mb-6">
+                        <div class="w-3 h-3 rounded-full bg-red-500/20"></div>
+                        <div class="w-3 h-3 rounded-full bg-yellow-500/20"></div>
+                        <div class="w-3 h-3 rounded-full bg-green-500/20"></div>
+                    </div>
+                    <p class="text-primary font-bold">// Block international spammers</p>
+                    <p class="mt-2"><span class="text-purple-400">const</span> <span class="text-blue-400">regex</span> = <span class="text-yellow-400">/^\+?([0-9]{1,3})\d{10}$/</span>;</p>
+                    <p class="mt-2"><span class="text-purple-400">if</span> (call.number.<span class="text-blue-400">matches</span>(regex)) {</p>
+                    <p class="ml-4 text-slate-300">&nbsp;&nbsp;screening.rejectCall();</p>
+                    <p class="ml-4 text-slate-300">&nbsp;&nbsp;logger.log(<span class="text-green-400">"Blocked: Pattern match"</span>);</p>
+                    <p>}</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Fully Open Source -->
+<section class="py-20 md:py-32">
+    <div class="max-w-[1200px] mx-auto px-6">
+        <div class="glow-card">
+            <div class="bg-background-dark border border-border-subtle rounded-xl p-8 md:p-12 text-center space-y-8">
+                <h2 class="text-3xl md:text-4xl font-black tracking-tight">Fully Open Source</h2>
+                <p class="max-w-2xl mx-auto text-slate-400 text-base md:text-lg">
+                    Transparency is at our core. We believe privacy tools should be auditable. No hidden trackers, no obfuscated code. Join our community on GitHub.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+                    <button class="bg-white text-black h-12 px-8 rounded-lg font-bold flex items-center gap-2 hover:bg-slate-200 transition-all">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                        Contribute on GitHub
+                    </button>
+                    <div class="flex items-center h-12 bg-surface border border-border-subtle rounded-lg px-6 font-mono text-primary font-bold">
+                        <span class="material-symbols-outlined mr-2">grade</span>
+                        6 Stars
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-background-dark border-t border-border-subtle py-16 md:py-20">
+    <div class="max-w-[1200px] mx-auto px-6">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-12 md:gap-8">
+            <div class="space-y-6 col-span-2 md:col-span-1">
+                <a href="index.html" class="flex items-center gap-2.5">
+                    <div class="w-6 h-6 bg-primary rounded flex items-center justify-center text-white">
+                        <span class="material-symbols-outlined !text-sm">shield_with_heart</span>
+                    </div>
+                    <span class="text-lg font-bold tracking-tight">CallFilter</span>
+                </a>
+                <p class="text-sm text-slate-500 max-w-xs leading-relaxed">
+                    The minimalist choice for call privacy on Android. 100% open source and local-first.
+                </p>
+            </div>
+            <div class="space-y-6">
+                <h4 class="text-sm font-bold uppercase tracking-widest text-slate-300">Resources</h4>
+                <ul class="space-y-4 text-sm text-slate-500">
+                    <li><a class="hover:text-primary transition-colors" href="#">Documentation</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="#">Installation Guide</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="#">F.A.Q</a></li>
+                </ul>
+            </div>
+            <div class="space-y-6">
+                <h4 class="text-sm font-bold uppercase tracking-widest text-slate-300">Project</h4>
+                <ul class="space-y-4 text-sm text-slate-500">
+                    <li><a class="hover:text-primary transition-colors" href="#">GitHub Repository</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="#">Releases</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="#">Contributors</a></li>
+                </ul>
+            </div>
+            <div class="space-y-6">
+                <h4 class="text-sm font-bold uppercase tracking-widest text-slate-300">Legal</h4>
+                <ul class="space-y-4 text-sm text-slate-500">
+                    <li><a class="hover:text-primary transition-colors" href="privacy.html">Privacy Policy</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="#">License</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="mt-16 md:mt-20 pt-8 border-t border-border-subtle flex flex-col md:flex-row justify-between gap-4 text-xs text-slate-600 font-medium">
+            <p>&copy; 2026 CallFilter Project. Built with privacy in mind.</p>
+            <div class="flex gap-6">
+                <a class="hover:text-slate-400" href="#">Twitter</a>
+                <a class="hover:text-slate-400" href="#">Discord</a>
+                <a class="hover:text-slate-400" href="#">Telegram</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+    const btn = document.getElementById('hamburger-btn');
+    const menu = document.getElementById('mobile-menu');
+    btn.addEventListener('click', () => menu.classList.toggle('open'));
+</script>
+</body>
+</html>

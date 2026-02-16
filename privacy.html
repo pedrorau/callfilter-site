@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Privacy Policy - CallFilter</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    <link href="css/styles.css" rel="stylesheet" />
+</head>
+<body class="bg-background-dark text-slate-100 selection:bg-primary/30">
+
+<!-- Navbar -->
+<nav class="sticky top-0 z-50 w-full border-b border-border-subtle bg-background-dark/80 backdrop-blur-md">
+    <div class="max-w-[1200px] mx-auto px-6 h-16 flex items-center justify-between">
+        <a href="index.html" class="flex items-center gap-2.5">
+            <div class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center text-white">
+                <span class="material-symbols-outlined !text-xl">shield_with_heart</span>
+            </div>
+            <span class="text-xl font-bold tracking-tight">CallFilter</span>
+        </a>
+        <div class="hidden md:flex items-center gap-10">
+            <a class="text-sm font-medium hover:text-primary transition-colors" href="index.html">Home</a>
+            <a class="text-sm font-medium hover:text-primary transition-colors" href="https://github.com/PedroRau">GitHub</a>
+            <a class="text-sm font-medium hover:text-primary transition-colors text-primary" href="privacy.html">Privacy Policy</a>
+        </div>
+        <div class="hidden md:block">
+            <button class="bg-primary hover:bg-primary/90 text-white px-5 py-2 rounded-lg text-sm font-semibold transition-all">
+                Download
+            </button>
+        </div>
+        <!-- Hamburger (mobile) -->
+        <button id="hamburger-btn" class="md:hidden text-slate-300" aria-label="Toggle menu">
+            <span class="material-symbols-outlined text-[28px]">menu</span>
+        </button>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="md:hidden border-t border-border-subtle bg-background-dark">
+        <div class="px-6 py-4 space-y-4">
+            <a class="block text-sm font-medium hover:text-primary transition-colors" href="index.html">Home</a>
+            <a class="block text-sm font-medium hover:text-primary transition-colors" href="https://github.com/PedroRau">GitHub</a>
+            <a class="block text-sm font-medium text-primary" href="privacy.html">Privacy Policy</a>
+            <button class="w-full bg-primary hover:bg-primary/90 text-white px-5 py-2 rounded-lg text-sm font-semibold transition-all">
+                Download
+            </button>
+        </div>
+    </div>
+</nav>
+
+<!-- Main Content -->
+<main class="relative min-h-screen pt-8 md:pt-12 pb-20 md:pb-24 px-6">
+    <div class="max-w-[750px] mx-auto">
+
+        <!-- Breadcrumbs (visible on md+) -->
+        <nav class="hidden md:flex items-center gap-2 mb-8 text-xs font-medium text-slate-500 uppercase tracking-widest">
+            <a class="hover:text-primary transition-colors" href="index.html">Home</a>
+            <span class="material-symbols-outlined text-[14px]">chevron_right</span>
+            <span class="text-slate-300">Privacy Policy</span>
+        </nav>
+
+        <!-- Header -->
+        <div class="mb-12 md:mb-16 border-l-4 border-primary pl-6">
+            <h1 class="text-3xl md:text-4xl xl:text-5xl font-black text-white mb-4 tracking-tight">Privacy Policy</h1>
+            <p class="text-slate-500 font-mono text-sm uppercase">Last Updated: February 16, 2026</p>
+        </div>
+
+        <!-- Content -->
+        <article class="space-y-12">
+
+            <!-- Intro -->
+            <section>
+                <p class="text-lg leading-relaxed text-slate-300">
+                    CallFilter is built with privacy as its absolute core feature. This application is designed to be fully autonomous and local.
+                    <span class="text-white font-medium">We do not collect, store, or transmit your personal data to any external servers.</span>
+                </p>
+            </section>
+
+            <!-- Section 01 -->
+            <section>
+                <h2 class="mono-heading font-mono text-primary text-sm font-bold mb-4 uppercase tracking-tighter">
+                    [01] INFORMATION_COLLECTION
+                </h2>
+                <div class="space-y-4 text-slate-400 leading-relaxed">
+                    <p>
+                        The application does not request, access, or store your name, email address, physical address, or any other personally identifiable information (PII).
+                    </p>
+                    <div class="bg-surface p-4 rounded-lg font-mono text-xs border border-border-subtle">
+                        DATA_STATUS: 0_COLLECTED<br />
+                        UPLOADS: DISABLED<br />
+                        ANALYTICS: NONE
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 02 -->
+            <section>
+                <h2 class="mono-heading font-mono text-primary text-sm font-bold mb-4 uppercase tracking-tighter">
+                    [02] DATA_USAGE
+                </h2>
+                <p class="text-slate-400 leading-relaxed mb-4">
+                    All call filtering logic and number processing occurs strictly on your device's local hardware. Incoming numbers are checked against your local blocklist; this comparison never leaves the temporary memory of your handset.
+                </p>
+                <ul class="space-y-2 text-sm font-mono text-slate-500">
+                    <li class="flex items-start gap-2">
+                        <span class="text-primary mt-1 text-[16px] material-symbols-outlined">check_circle</span>
+                        <span>Local_Processing: TRUE</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="text-primary mt-1 text-[16px] material-symbols-outlined">check_circle</span>
+                        <span>Cloud_Sync: FALSE</span>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Section 03 -->
+            <section>
+                <h2 class="mono-heading font-mono text-primary text-sm font-bold mb-4 uppercase tracking-tighter">
+                    [03] THIRD_PARTY_SERVICES
+                </h2>
+                <p class="text-slate-400 leading-relaxed">
+                    CallFilter does not integrate with any third-party SDKs, advertising networks, or tracking libraries. There are no external APIs involved in the core filtering process.
+                </p>
+            </section>
+
+            <!-- Section 04 - Contact -->
+            <section class="p-8 rounded-xl bg-primary/5 border border-primary/20">
+                <h2 class="mono-heading font-mono text-xl font-bold text-white mb-4">[04] CONTACT</h2>
+                <p class="text-slate-400 mb-6 leading-relaxed">
+                    As an open-source-centric project, we welcome audits of our privacy claims. If you have questions or wish to report a security concern:
+                </p>
+                <a class="inline-flex items-center gap-2 px-5 py-3 bg-primary text-white rounded-lg font-mono text-sm font-bold hover:bg-primary/90 transition-all" href="https://github.com/callfilter/issues">
+                    <span class="material-symbols-outlined text-[20px]">terminal</span>
+                    OPEN_GITHUB_ISSUE
+                </a>
+            </section>
+
+        </article>
+
+        <!-- Bottom Note -->
+        <div class="mt-16 md:mt-20 pt-8 border-t border-border-subtle text-center">
+            <p class="text-xs font-mono text-slate-500 uppercase tracking-widest">
+                Revision: 2026.02.16<br />
+                Status: Verified_Secure
+            </p>
+        </div>
+
+    </div>
+</main>
+
+<!-- Footer -->
+<footer class="bg-background-dark border-t border-border-subtle py-16 md:py-20">
+    <div class="max-w-[1200px] mx-auto px-6">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-12 md:gap-8">
+            <div class="space-y-6 col-span-2 md:col-span-1">
+                <a href="index.html" class="flex items-center gap-2.5">
+                    <div class="w-6 h-6 bg-primary rounded flex items-center justify-center text-white">
+                        <span class="material-symbols-outlined !text-sm">shield_with_heart</span>
+                    </div>
+                    <span class="text-lg font-bold tracking-tight">CallFilter</span>
+                </a>
+                <p class="text-sm text-slate-500 max-w-xs leading-relaxed">
+                    The minimalist choice for call privacy on Android. 100% open source and local-first.
+                </p>
+            </div>
+            <div class="space-y-6">
+                <h4 class="text-sm font-bold uppercase tracking-widest text-slate-300">Resources</h4>
+                <ul class="space-y-4 text-sm text-slate-500">
+                    <li><a class="hover:text-primary transition-colors" href="#">Documentation</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="#">Installation Guide</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="#">F.A.Q</a></li>
+                </ul>
+            </div>
+            <div class="space-y-6">
+                <h4 class="text-sm font-bold uppercase tracking-widest text-slate-300">Project</h4>
+                <ul class="space-y-4 text-sm text-slate-500">
+                    <li><a class="hover:text-primary transition-colors" href="#">GitHub Repository</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="#">Releases</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="#">Contributors</a></li>
+                </ul>
+            </div>
+            <div class="space-y-6">
+                <h4 class="text-sm font-bold uppercase tracking-widest text-slate-300">Legal</h4>
+                <ul class="space-y-4 text-sm text-slate-500">
+                    <li><a class="hover:text-primary transition-colors" href="privacy.html">Privacy Policy</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="#">License</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="mt-16 md:mt-20 pt-8 border-t border-border-subtle flex flex-col md:flex-row justify-between gap-4 text-xs text-slate-600 font-medium">
+            <p>&copy; 2026 CallFilter Project. Built with privacy in mind.</p>
+            <div class="flex gap-6">
+                <a class="hover:text-slate-400" href="#">Twitter</a>
+                <a class="hover:text-slate-400" href="#">Discord</a>
+                <a class="hover:text-slate-400" href="#">Telegram</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+    const btn = document.getElementById('hamburger-btn');
+    const menu = document.getElementById('mobile-menu');
+    btn.addEventListener('click', () => menu.classList.toggle('open'));
+</script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "name": "callfilter-site",
+  "version": "1.0.0",
+  "description": "Official website for CallFilter — app information, support, and privacy policy.",
+  "scripts": {
+    "build": "tailwindcss -i css/input.css -o css/styles.css -m",
+    "dev": "tailwindcss -i css/input.css -o css/styles.css --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pedrorau/callfilter-site.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/pedrorau/callfilter-site/issues"
+  },
+  "homepage": "https://github.com/pedrorau/callfilter-site#readme",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.18",
+    "tailwindcss": "^4.1.18"
+  }
+}

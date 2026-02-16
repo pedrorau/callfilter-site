@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CallFilter | Local Android Call Filtering</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#195de6",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#0a0a0a",
+                        "surface": "#161b22",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "mono": ["JetBrains Mono", "monospace"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        .mono-text {
+            font-family: 'JetBrains Mono', monospace;
+        }
+        .glass-border {
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 transition-colors duration-300">
+<!-- Navigation -->
+<nav class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-white/10">
+<div class="max-w-screen-xl mx-auto px-6 h-16 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-2xl">shield_person</span>
+<span class="font-bold tracking-tight text-lg">CallFilter</span>
+</div>
+<div class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-500 dark:text-slate-400">
+<a class="hover:text-primary transition-colors" href="#">Home</a>
+<a class="hover:text-primary transition-colors" href="#">GitHub</a>
+<a class="hover:text-primary transition-colors" href="#">Privacy</a>
+</div>
+<div class="md:hidden">
+<span class="material-symbols-outlined">menu</span>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative pt-20 pb-16 px-6 overflow-hidden">
+<div class="max-w-3xl mx-auto text-center">
+<h1 class="text-5xl md:text-7xl font-bold tracking-tighter mb-6 bg-clip-text text-transparent bg-gradient-to-b from-white to-slate-400">
+                CallFilter
+            </h1>
+<p class="text-xl text-slate-500 dark:text-slate-400 mb-10 max-w-xl mx-auto leading-relaxed">
+                Local call filtering for Android. <br/>
+<span class="text-primary font-mono text-sm uppercase tracking-widest">Private by design.</span>
+</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center mb-16">
+<button class="bg-primary hover:bg-primary/90 text-white font-semibold py-3 px-8 rounded-lg flex items-center justify-center gap-2 transition-all">
+<span class="material-symbols-outlined text-xl">code</span>
+                    View on GitHub
+                </button>
+<button class="border border-slate-300 dark:border-white/20 hover:bg-white/5 font-semibold py-3 px-8 rounded-lg flex items-center justify-center gap-2 transition-all">
+<span class="material-symbols-outlined text-xl">download</span>
+                    Google Play
+                </button>
+</div>
+<!-- Phone Mockup -->
+<div class="relative mx-auto max-w-[280px] aspect-[9/19] bg-slate-900 rounded-[2.5rem] p-3 border-[6px] border-slate-800 shadow-2xl overflow-hidden">
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-24 h-6 bg-slate-800 rounded-b-xl z-10"></div>
+<div class="w-full h-full bg-slate-950 rounded-[1.8rem] overflow-hidden flex flex-col p-4 pt-10 text-left">
+<div class="flex items-center gap-3 mb-8">
+<div class="size-10 rounded-full bg-primary/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">verified_user</span>
+</div>
+<div>
+<div class="h-3 w-20 bg-white/10 rounded mb-1"></div>
+<div class="h-2 w-12 bg-white/5 rounded"></div>
+</div>
+</div>
+<div class="space-y-4">
+<div class="h-12 w-full bg-white/5 rounded-lg flex items-center px-3 gap-3">
+<div class="size-6 rounded bg-red-500/20"></div>
+<div class="h-2 flex-1 bg-white/10 rounded"></div>
+</div>
+<div class="h-12 w-full bg-white/5 rounded-lg flex items-center px-3 gap-3">
+<div class="size-6 rounded bg-green-500/20"></div>
+<div class="h-2 flex-1 bg-white/10 rounded"></div>
+</div>
+<div class="h-12 w-full bg-white/5 rounded-lg flex items-center px-3 gap-3 opacity-50">
+<div class="size-6 rounded bg-white/5"></div>
+<div class="h-2 flex-1 bg-white/10 rounded"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Features -->
+<section class="py-20 px-6 border-y border-slate-200 dark:border-white/5 bg-slate-50 dark:bg-slate-900/20">
+<div class="max-w-screen-xl mx-auto grid grid-cols-1 md:grid-cols-5 gap-8">
+<div class="text-center group">
+<div class="size-12 mx-auto mb-4 flex items-center justify-center rounded-xl bg-primary/10 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">block</span>
+</div>
+<h3 class="font-mono text-xs uppercase tracking-tighter mb-2 opacity-60">Filtering</h3>
+<p class="text-sm font-medium">Blocks unwanted calls</p>
+</div>
+<div class="text-center group">
+<div class="size-12 mx-auto mb-4 flex items-center justify-center rounded-xl bg-primary/10 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">wifi_off</span>
+</div>
+<h3 class="font-mono text-xs uppercase tracking-tighter mb-2 opacity-60">Local</h3>
+<p class="text-sm font-medium">Works offline</p>
+</div>
+<div class="text-center group">
+<div class="size-12 mx-auto mb-4 flex items-center justify-center rounded-xl bg-primary/10 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">rule</span>
+</div>
+<h3 class="font-mono text-xs uppercase tracking-tighter mb-2 opacity-60">Logic</h3>
+<p class="text-sm font-medium">Rules based filtering</p>
+</div>
+<div class="text-center group">
+<div class="size-12 mx-auto mb-4 flex items-center justify-center rounded-xl bg-primary/10 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">no_accounts</span>
+</div>
+<h3 class="font-mono text-xs uppercase tracking-tighter mb-2 opacity-60">Privacy</h3>
+<p class="text-sm font-medium">No accounts</p>
+</div>
+<div class="text-center group">
+<div class="size-12 mx-auto mb-4 flex items-center justify-center rounded-xl bg-primary/10 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">visibility_off</span>
+</div>
+<h3 class="font-mono text-xs uppercase tracking-tighter mb-2 opacity-60">Security</h3>
+<p class="text-sm font-medium">No tracking</p>
+</div>
+</div>
+</section>
+<!-- Screenshots -->
+<section class="py-24 px-6 overflow-hidden">
+<div class="max-w-screen-xl mx-auto">
+<h2 class="mono-text text-sm uppercase tracking-[0.3em] text-center mb-16 text-primary">Interface Preview</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center justify-center">
+<div class="aspect-[9/19] bg-slate-100 dark:bg-white/5 rounded-2xl glass-border flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Screenshot of the call logs screen showing blocked spam calls" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVsLnzW6F7VJPunhDoQL_MWex6yYwEr0H5YYkCF-phmimVuKr8fxEFR_2W1ilMOG5Pc0wBBuTsXs7iALI3AHUluG2Q0cZiSC2Qr1OtH16Ourg74meAO909sV36JZ4eaGgGcvhYNiVgWO145hXI_SNg8ysdkB9WidC4d3G7BRQRL6cRTLjcEFctxlwMZRWUcg7ODrxE0OKsfYTXOzcJpFatxgJEZP6muWQR5q70UJWf0Vam7aDf74w2g7eu10Ws_wTA2s0cdR1tACE"/>
+</div>
+<div class="aspect-[9/19] bg-slate-100 dark:bg-white/5 rounded-2xl glass-border flex items-center justify-center overflow-hidden scale-105 border-primary/30 border-2">
+<img class="w-full h-full object-cover" data-alt="Screenshot of the filtering rules management interface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1vMuPOsYvhkoXWi9OlJMTaOXr3vMveua7kKpcTJPYYGdTxn3kicWmg1lVecji6Ww7TseKcb7mgJ1-6U9iugw8682xbPIqlriccv4NshsCUW0_UW2S7v2mq4vN2aNgIY8S7aoGOB--BrtApPzlW5e151hK4VmWQY84Hprm1jl0YcLX6QDp_c7awKL8ECQ1xY78U4l1H2SwPU14uACG2hDMne9lCeiSZ0-h8O2Ae3ap0jOKCN1jSK8NH8Ll0yZmT3nfyAhFKEUbw2c"/>
+</div>
+<div class="aspect-[9/19] bg-slate-100 dark:bg-white/5 rounded-2xl glass-border flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Screenshot of the settings and privacy configuration screen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVS-CGW4SEhz00uQebAH9jih-YAqxAPIN3SBcvO3XbrTk_W4umwndQXJetueW4JfX4qjKffGkWZx5SNBF8-XmxXZ7MjWFEAmbPI076PQXzCqkCt1Ts7NFFj5w_E40w7UzvMzUDhtX4m9hm2VLEoohVaipFl6wkT4YzvdvJnUfx3-mTwRG_7qtlZjfZOpDHHwNtxA7mdpckvEGaExhsDVbznwOSB1sYQPhuYQ7E8eAqeI7ctCuI4fBdgQMLl8-OorOSmnKeEDPPcBs"/>
+</div>
+</div>
+</div>
+</section>
+<!-- How it works -->
+<section class="py-20 px-6">
+<div class="max-w-3xl mx-auto bg-slate-100 dark:bg-white/5 rounded-2xl p-8 border border-slate-200 dark:border-white/10">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary">terminal</span>
+<h2 class="font-mono text-lg font-bold">Technical Implementation</h2>
+</div>
+<div class="space-y-6 text-slate-600 dark:text-slate-400 leading-relaxed">
+<p>
+                    CallFilter leverages Android's native <code class="bg-primary/10 text-primary px-1.5 py-0.5 rounded font-mono text-sm">CallScreeningService</code> API. Unlike traditional blockers, it receives call metadata directly from the system before your phone even rings.
+                </p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="p-4 rounded-lg bg-white dark:bg-black/40 border border-slate-200 dark:border-white/5">
+<div class="font-mono text-xs text-primary mb-1 uppercase tracking-wider">Processing</div>
+<p class="text-sm">Runs entirely on-device. No cloud databases or external lookups.</p>
+</div>
+<div class="p-4 rounded-lg bg-white dark:bg-black/40 border border-slate-200 dark:border-white/5">
+<div class="font-mono text-xs text-primary mb-1 uppercase tracking-wider">Permission</div>
+<p class="text-sm">Requires only minimal permissions to manage calls. No internet required.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Open Source Card -->
+<section class="py-20 px-6">
+<div class="max-w-screen-xl mx-auto">
+<div class="relative overflow-hidden rounded-3xl bg-primary px-8 py-12 text-center text-white">
+<div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 24px 24px;"></div>
+<h2 class="text-3xl font-bold mb-4 relative z-10">Fully Open Source</h2>
+<p class="text-primary-foreground/80 mb-8 max-w-lg mx-auto relative z-10">
+                    We believe privacy tools should be transparent. Built by the community, for the community. Licensed under MIT.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center relative z-10">
+<a class="bg-white text-primary font-bold py-3 px-8 rounded-full hover:bg-slate-100 transition-colors" href="#">
+                        Contribute on GitHub
+                    </a>
+<div class="flex items-center justify-center gap-2 font-mono text-sm">
+<span class="material-symbols-outlined">star</span>
+<span>1.2k Stars</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="py-12 px-6 border-t border-slate-200 dark:border-white/5">
+<div class="max-w-screen-xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-2 opacity-50">
+<span class="material-symbols-outlined text-sm">shield_person</span>
+<span class="font-mono text-xs uppercase tracking-widest font-bold">CallFilter 2024</span>
+</div>
+<div class="flex gap-8 text-xs font-mono uppercase tracking-widest opacity-50">
+<a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-primary transition-colors" href="#">Documentation</a>
+<a class="hover:text-primary transition-colors" href="#">GitHub</a>
+</div>
+</div>
+</footer>
+</body></html>
